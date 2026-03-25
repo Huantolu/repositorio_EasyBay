@@ -1,0 +1,28 @@
+.menu1{
+    display: flex;
+
+}
+.imgleaf{
+    background-color: #00d1b2;
+    border-radius: 5px;
+    display: flex;
+    width: 80px;
+    height: 80px;
+}
+.leaf{
+    
+}
+.title{
+    margin-left: 30px;
+    font-size: 60px;
+    display: flex;
+    vertical-align: baseline;
+}
+input{
+    width: 650px;
+    height: 80px;
+}
+.busca{
+    margin-left: -5px;
+    height: 80px;
+}
